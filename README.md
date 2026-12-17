@@ -11,3 +11,5 @@ One sentence, at most 25 words, explaining a modern job so a grandmother both un
 ```sh
 node main.ts
 ```
+
+No arguments, input, or dependencies — it prints the single sentence and exits.
